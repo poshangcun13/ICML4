@@ -1,0 +1,34 @@
+{
+  "tables": {
+    "tables/base1024.tex": "397855dea2cae956c53b4f2ed0142b78672de5d807a82cad9f96081b9970c863",
+    "tables/base128.tex": "dd7c47ea868a4970c9078f7e358b0905184a4278f8b7bedc56ed4a609f83c9d0",
+    "tables/base256.tex": "87e5763f8055d34bd444a093a4b94de8182fe05f7aae8df386072ab00c9e92e8",
+    "tables/base32.tex": "90ec9f485af7e576921c03a99ffe2128fa72bee830764771820df5ec9734d30d",
+    "tables/base64.tex": "1bc0778c72d05d4b0e17b89925e75003bd89188fed973081326b116f4952de7d",
+    "tables/budget.tex": "481ea751527989e73ed16db79ef4e20ed8ce4e07fc08513d8e9c92d870a312e7",
+    "tables/centers.tex": "13ef5ebddddfa8242c9c498d336ad1ec96f4962f6bfe6e48bbba07c9e37b45d2",
+    "tables/continuous.tex": "45939731fefa2cfa8516e1dc0e9209f25d89c1325220c62bce9697ccd3557817",
+    "tables/crossings.tex": "65ee8c7ca8de7008be60f7374f501688b5aa0c422cf2411f917b244b5a53e798",
+    "tables/external.tex": "983edf015afe53d0bb81c1221ae63325113db43de4aa74187837a81f6ca495c2",
+    "tables/fixed.tex": "4277c41e2e8c4e394a7473388b87be4e8dcab6392df2e4c94915258f2d5b6b27",
+    "tables/lawgrid.tex": "6e3dd10d6544624e571bcf16d22287c1ffa379e7684c81e41ef83bd97e818ce3",
+    "tables/moving.tex": "02fa7c76f9632c59f9873dac128669322a62069fa50862ba1ce2ab9c4dd95962",
+    "tables/nested.tex": "bcd639c68f38b602c00826f661bc33300e21d785e44daa1430459988ad046d8c",
+    "tables/panels.tex": "3f80c71f71fe754406d44d2f4866d234ce80be54c9b109d68e8e6c786dbb4d6b",
+    "tables/query.tex": "67f2e8b6bf6f953a4280e5caca8375c1c3fd81b39b8a9e17a53eb80ea2fd0f40",
+    "tables/sampling.tex": "ae39fceb469688c7712d7aa61eeb924770c33f0949e0b0563d5377913662eb01",
+    "tables/shrinking.tex": "fe29fe923c5b8f81f13da74359832e89fbffebe79c2c1d860d7822bab228b403",
+    "tables/tasks.tex": "be12f479bf86b102a01b2d3d195e56557786f8c691624502698456128f04d852"
+  },
+  "figures": {
+    "figures/bounds.pdf": "33bffaec0746de715121465bd53b2ae0cc0b1ca2fa8b8650b5a871dc6bccd8e5",
+    "figures/locations.pdf": "b25dbd77c2cfc9c7c7c9a4557fe75bb8d3db298060bb36bb2e3fafaa9aca12dc",
+    "figures/reporting.pdf": "c5a8d0c4455cec1d54231f1828d97ab5f625a1c309293087b16f2f48084a0179",
+    "figures/sensitivity.pdf": "f7661f741d546e309dd706774052ea2dd3f16b946799ed41c32f8d20db9d18df",
+    "figures/transition.pdf": "d3e61f764c89660d3cf22bb296a3eedd7e331b3b9d0ac9d20e9af2dbe419fd77"
+  },
+  "counts": {
+    "data/original/audit_panel.csv": "7d28b9258a83fe094c160db8c00e531438c7de04239e7b68ba71d66fe3babba9",
+    "data/original/audit_heldout.csv": "0ad395ef9c8cef60b3014501471e2d6f0de9467c6c3654e14416df644bfda87a"
+  }
+}

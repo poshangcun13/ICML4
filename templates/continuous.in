@@ -1,0 +1,19 @@
+\begin{table}[htbp]
+\centering
+\caption{Normalized gate risk for continuous scores. Monte Carlo standard errors are below 0.008. The final row gives the Gaussian limit for each law.}
+\label{tab:continuous}
+\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+& \multicolumn{3}{c}{Uniform} & \multicolumn{3}{c}{Endpoint optimizer}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+$n$ & $z=-1$ & $z=0$ & $z=1$ & $z=-1$ & $z=0$ & $z=1$\\
+\midrule
+@@ROW0@@
+@@ROW1@@
+@@ROW2@@
+\midrule
+@@ROW3@@
+\bottomrule
+\end{tabular*}
+\end{table}

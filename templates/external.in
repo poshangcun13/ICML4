@@ -1,0 +1,17 @@
+\begin{table}[htbp]
+\centering
+\caption{Two-sided reporting at $b=10^{-9}$. Each dataset column group gives the test error count followed by normalized risk at three report counts.}
+\label{tab:external}
+\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrrr@{}}
+\toprule
+& \multicolumn{4}{c}{Digits (719 test instances)} & \multicolumn{4}{c}{Wine (72 test instances)}\\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}
+Classifier & Errors & 128 & 1024 & 8192 & Errors & 128 & 1024 & 8192\\
+\midrule
+@@ROW0@@
+@@ROW1@@
+@@ROW2@@
+\bottomrule
+\end{tabular*}
+\end{table}

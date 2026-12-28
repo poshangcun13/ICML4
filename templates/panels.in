@@ -1,0 +1,17 @@
+\begin{table}[htbp]
+\centering
+\caption{Mean normalized gate risk across participants at $n=1024$. For $b=10^{-9}$, we multiply both the mean and the 95\% participant bootstrap confidence interval (CI) by $10^3$. The last column gives the unscaled mean for $b=10^{-90}$. Rounding can produce 1.000000. The final row covers ten additional Alljoined participants.}
+\label{tab:panels}
+\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Panel & N & $10^3\!\times$ ratio & 95\% CI & $b=10^{-90}$\\
+\midrule
+@@ROW0@@
+@@ROW1@@
+@@ROW2@@
+\midrule
+@@ROW3@@
+\bottomrule
+\end{tabular*}
+\end{table}

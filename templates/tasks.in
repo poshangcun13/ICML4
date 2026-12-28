@@ -1,0 +1,16 @@
+\begin{table}[htbp]
+\centering
+\caption{Cosine decoding. Accuracy averages the two decoders. We compare joint failure $p$ with the product of marginal error rates $p_{\rm ind}$ and report normalized gate risk at that product ($n=1024$, $b=10^{-9}$). Entries are participant means.}
+\label{tab:tasks}
+\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Panel & Accuracy & $p$ & $p_{\rm ind}$ & Ratio at $p_{\rm ind}$\\
+\midrule
+@@ROW0@@
+@@ROW1@@
+@@ROW2@@
+@@ROW3@@
+\bottomrule
+\end{tabular*}
+\end{table}

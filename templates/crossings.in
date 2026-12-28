@@ -1,0 +1,15 @@
+\begin{table}[htbp]
+\centering
+\caption{Mean midpoint from count sums for 61 participants and mean absolute deviations from those midpoints. MC errors average over participant--seed pairs. Widths compare the mean observed and predicted spans from 10\% to 90\% of audit risk.}
+\label{tab:cross}
+\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rrrrrr@{}}
+\toprule
+$n$ & $L_{0.5}$ & $nK$ error & Adj. error & MC error & Widths\\
+\midrule
+@@ROW0@@
+@@ROW1@@
+@@ROW2@@
+\bottomrule
+\end{tabular*}
+\end{table}
